@@ -9,7 +9,6 @@ public class BankAccount {
 
     private ArrayList<String> transactions;
 
-    //!Constructor
     public BankAccount(int accountNumber, String accountHolder, String pin) {
 
         this.accountNumber = accountNumber;
@@ -20,12 +19,10 @@ public class BankAccount {
         transactions = new ArrayList<>();
     }
 
-    //!Verify PIN
     public boolean verifyPin(String enteredPin) {
         return pin.equals(enteredPin);
     }
 
-    //!Deposit money
     public void deposit(double amount) {
 
         if (!Double.isFinite(amount) || amount <= 0) {
@@ -37,7 +34,6 @@ public class BankAccount {
         }
     }
 
-    //!Withdraw money
     public void withdraw(double amount) {
 
         if (!Double.isFinite(amount) || amount <= 0) {
@@ -51,7 +47,6 @@ public class BankAccount {
         }
     }
 
-    //!Check balance
     public void checkBalance() {
 
         System.out.println("Account Number: " + accountNumber);
@@ -59,7 +54,6 @@ public class BankAccount {
         System.out.println("Current Balance: Rs. " + balance);
     }
 
-    //!Display transaction history
     public void showTransactionHistory() {
 
         System.out.println("\n===== TRANSACTION HISTORY =====");
