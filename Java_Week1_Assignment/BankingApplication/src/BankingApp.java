@@ -5,7 +5,6 @@ public class BankingApp {
     private BankAccount account;
     private Scanner sc;
 
-    //!Constructor
     public BankingApp() {
 
         //@Demo account and PIN
@@ -14,12 +13,10 @@ public class BankingApp {
         sc = new Scanner(System.in);
     }
 
-    //!Start banking application
     public void start() {
 
         System.out.println("===== BANK LOGIN =====");
 
-        //@PIN authentication
         boolean authenticated = false;
 
         for (int attempt = 1; attempt <= 3; attempt++) {
@@ -48,7 +45,6 @@ public class BankingApp {
             return;
         }
 
-        //@Banking menu
         int choice = 0;
 
         do {
@@ -101,7 +97,6 @@ public class BankingApp {
         } while (choice != 5);
     }
 
-    //@Read integer safely
     private int readInt(String message) {
 
         while (true) {
@@ -117,7 +112,6 @@ public class BankingApp {
         }
     }
 
-    //@Read decimal number safely
     private double readDouble(String message) {
 
         while (true) {
