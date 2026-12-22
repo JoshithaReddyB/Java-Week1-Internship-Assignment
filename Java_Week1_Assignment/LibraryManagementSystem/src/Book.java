@@ -6,7 +6,6 @@ public class Book {
     private boolean isAvailable;
     private String issuedTo;
 
-    //!Constructor
     public Book(int bookId, String title, String author) {
         this.bookId = bookId;
         this.title = title;
@@ -15,7 +14,6 @@ public class Book {
         this.issuedTo = "";
     }
 
-    //!Getters
     public int getBookId() {
         return bookId;
     }
@@ -36,19 +34,16 @@ public class Book {
         return issuedTo;
     }
 
-    //!Issue book
     public void issueBook(String studentName) {
         isAvailable = false;
         issuedTo = studentName;
     }
 
-    //!Return book
     public void returnBook() {
         isAvailable = true;
         issuedTo = "";
     }
 
-    //!Display book details
     public void displayBook() {
         System.out.println("Book ID: " + bookId);
         System.out.println("Title: " + title);
