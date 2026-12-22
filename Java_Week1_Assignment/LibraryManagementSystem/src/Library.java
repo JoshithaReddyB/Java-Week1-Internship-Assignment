@@ -4,12 +4,10 @@ public class Library {
 
     private ArrayList<Book> books;
 
-    //!Constructor
     public Library() {
         books = new ArrayList<>();
     }
 
-    //!Add a new book
     public void addBook(Book book) {
 
         for (Book b : books) {
@@ -23,7 +21,6 @@ public class Library {
         System.out.println("Book added successfully!");
     }
 
-    //!View all books
     public void viewBooks() {
 
         if (books.isEmpty()) {
@@ -37,7 +34,6 @@ public class Library {
         }
     }
 
-    //!Search book by ID
     public void searchBookById(int bookId) {
 
         for (Book book : books) {
@@ -51,7 +47,6 @@ public class Library {
         System.out.println("Book not found!");
     }
 
-    //!Search book by title
     public void searchBookByTitle(String title) {
 
         boolean found = false;
@@ -68,7 +63,6 @@ public class Library {
         }
     }
 
-    //!Issue a book
     public void issueBook(int bookId, String studentName) {
 
         for (Book book : books) {
@@ -89,7 +83,6 @@ public class Library {
         System.out.println("Book not found!");
     }
 
-    //!Return a book
     public void returnBook(int bookId) {
 
         for (Book book : books) {
@@ -110,7 +103,6 @@ public class Library {
         System.out.println("Book not found!");
     }
 
-    //!Remove a book
     public void removeBook(int bookId) {
 
         for (Book book : books) {
@@ -125,7 +117,6 @@ public class Library {
         System.out.println("Book not found!");
     }
 
-    //!View only available books
     public void viewAvailableBooks() {
 
         boolean found = false;
